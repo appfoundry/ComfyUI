@@ -41,10 +41,14 @@ def apply_custom_paths():
     # These are the default folders that checkpoints, clip and vae models will be saved to when using CheckpointSave, etc.. nodes
     folder_paths.add_model_folder_path("checkpoints", os.path.join(folder_paths.get_output_directory(), "checkpoints"))
     folder_paths.add_model_folder_path("clip", os.path.join(folder_paths.get_output_directory(), "clip"))
+    folder_paths.add_model_folder_path("text_encoders", os.path.join(folder_paths.get_output_directory(), "text_encoders"))
     folder_paths.add_model_folder_path("vae", os.path.join(folder_paths.get_output_directory(), "vae"))
     folder_paths.add_model_folder_path("diffusion_models",
                                        os.path.join(folder_paths.get_output_directory(), "diffusion_models"))
     folder_paths.add_model_folder_path("loras", os.path.join(folder_paths.get_output_directory(), "loras"))
+    folder_paths.add_model_folder_path("diffusers", os.path.join(folder_paths.get_output_directory(), "diffusers"))
+    folder_paths.add_model_folder_path("LLM", os.path.join(folder_paths.get_output_directory(), "LLM"))
+    folder_paths.add_model_folder_path("VLM", os.path.join(folder_paths.get_output_directory(), "VLM"))
 
     if args.input_directory:
         input_dir = os.path.abspath(args.input_directory)
