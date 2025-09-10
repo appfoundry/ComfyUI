@@ -1,0 +1,20 @@
+runpod_comfyui:
+  is_default: true
+  base_path: /workspace/comfyui
+  download_model_base: models/
+  checkpoints: models/checkpoints/
+  clip: models/clip/
+  text_encoders: models/text_encoders/
+  clip_vision: models/clip_vision/
+  configs: models/configs/
+  controlnet: models/controlnet/
+  embeddings: models/embeddings/
+  loras: models/loras/
+  upscale_models: models/upscale_models/
+  vae: models/vae/
+  unet: models/unet/
+  style_models: models/style_models/
+  diffusers: models/diffusers/
+  diffusion_models: models/diffusion_models/
+  LLM: models/LLM/
+  VLM: models/VLM/
