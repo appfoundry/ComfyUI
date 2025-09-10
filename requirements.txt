@@ -1,10 +1,15 @@
 comfyui-frontend-package==1.25.11
 comfyui-workflow-templates==0.1.75
 comfyui-embedded-docs==0.2.6
-torch
-torchsde
-torchvision
-torchaudio
+
+#NVIDIA Blackwell support https://github.com/comfyanonymous/ComfyUI/discussions/6643
+--extra-index-url https://download.pytorch.org/whl/nightly/cu128
+pytorch-triton==3.5.0+gitfccfc522
+torch==2.10.0.dev20250910+cu128
+torchaudio==2.8.0.dev20250910+cu128
+torchsde==0.2.6
+torchvision==0.24.0.dev20250910+cu128
+
 numpy>=1.25.0
 einops
 transformers>=4.37.2
